@@ -64,6 +64,8 @@ The advertised version tracks the Apollo-Reborn tweak version. Before raising an
   </picture>
 </a>
 
+> **macOS:** [Install with BeamIPA](https://beamipa.app/install?repo=Balackburn/Apollo)
+
 ## No Extensions Source (Avoid AppID Limit)
 
 <a href="https://intradeus.github.io/http-protocol-redirector?r=altstore://source?url=https://raw.githubusercontent.com/Balackburn/Apollo/refs/heads/main/apps_noext.json">
